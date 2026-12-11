@@ -1,0 +1,11 @@
+{
+  "name": "Lexicon — Şəxsi dil sistemi",
+  "short_name": "Lexicon",
+  "description": "Şəxsi söz bazası, ifadələr, qrammatika və təkrar sistemi",
+  "lang": "az",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f7",
+  "theme_color": "#f5f6f7",
+  "icons": [{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
